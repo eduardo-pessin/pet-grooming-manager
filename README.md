@@ -35,4 +35,4 @@ Each record contains:
 Clone this repository:
 
 ```bash
-git clone (https://github.com/eduardo-pessin/pet-grooming-manager)
+git clone https://github.com/eduardo-pessin/pet-grooming-manager
